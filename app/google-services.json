@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451906923490",
+    "project_id": "chickenstorage-3e4fd",
+    "storage_bucket": "chickenstorage-3e4fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451906923490:android:4c70dfe53526d5700727bb",
+        "android_client_info": {
+          "package_name": "com.chiking.storgasoft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7T3HYXSYBQryuv46C2pdaO-H3fVBh6P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
