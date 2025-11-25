@@ -12,16 +12,16 @@ class ChickenStoragePushToken {
     suspend fun chickenStorageGetToken(): String = suspendCoroutine { continuation ->
         try {
             FirebaseMessaging.getInstance().token.addOnCompleteListener {
-                if (!it.isSuccessful) {
-                    continuation.resume(it.result)
-                    Log.d(ChickenStorageApplication.CHICKEN_STORAGE_MAIN_TAG, "Token error: ${it.exception}")
+                if (it.isSuccessful) {
+                    continuation.resume(it.result ?: "")
                 } else {
-                    continuation.resume(it.result)
+                    Log.d(ChickenStorageApplication.CHICKEN_STORAGE_MAIN_TAG, "Token error: ${it.exception}")
+                    continuation.resume("null")
                 }
             }
         } catch (e: Exception) {
             Log.d(ChickenStorageApplication.CHICKEN_STORAGE_MAIN_TAG, "FirebaseMessagingPushToken = null")
-            continuation.resume("")
+            continuation.resume("null")
         }
     }
 
